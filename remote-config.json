@@ -1,1 +1,9 @@
-{"enabled":true,"graceDays":7,"latestVersion":"2.6","messageAr":"توجد نسخة أحدث من التطبيق، ويلزم التحديث للمتابعة.","messageEn":"A newer version of the app is available and updating is required to continue.","minVersionCode":9,"updateUrl":""}
+{
+  "enabled": true,
+  "minVersionCode": 20,
+  "latestVersion": "3.0",
+  "updateUrl": "https://raw.githubusercontent.com/yahyajames1/Halab-tech-comp/main/halab-tech.apk",
+  "messageAr": "صدر تحديث حلب تك 3.0: 1870 مجموعة توافق، شرح بالإنكليزية، وإصلاح البحث الصوتي. حدّث الآن، وتابع قناة التحديثات على تيليغرام: https://t.me/ScreensBatteriesComp",
+  "messageEn": "Halab Tech 3.0 is out: 1870 compatibility groups, English explanations, and a voice search fix. Update now, and follow our Telegram updates channel: https://t.me/ScreensBatteriesComp",
+  "graceDays": 7
+}
