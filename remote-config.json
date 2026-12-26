@@ -1,9 +1,9 @@
 {
   "enabled": true,
-  "minVersionCode": 20,
-  "latestVersion": "3.0",
+  "minVersionCode": 21,
+  "latestVersion": "3.0.1",
   "updateUrl": "https://raw.githubusercontent.com/yahyajames1/Halab-tech-comp/main/halab-tech.apk",
-  "messageAr": "صدر تحديث حلب تك 3.0: 1870 مجموعة توافق، شرح بالإنكليزية، وإصلاح البحث الصوتي. حدّث الآن، وتابع قناة التحديثات على تيليغرام: https://t.me/ScreensBatteriesComp",
-  "messageEn": "Halab Tech 3.0 is out: 1870 compatibility groups, English explanations, and a voice search fix. Update now, and follow our Telegram updates channel: https://t.me/ScreensBatteriesComp",
+  "messageAr": "صدر تحديث حلب تك 3.0.1: اسم التطبيق صار «حلب تك»، مع 1870 مجموعة توافق وشرح بالإنكليزية وإصلاح البحث الصوتي. حدّث الآن، وتابع قناة التحديثات على تيليغرام: https://t.me/ScreensBatteriesComp",
+  "messageEn": "Halab Tech 3.0.1 is out: the app name is now Halab Tech, with 1870 compatibility groups, English explanations, and a voice search fix. Update now, and follow our Telegram updates channel: https://t.me/ScreensBatteriesComp",
   "graceDays": 7
 }
