@@ -1,5 +1,5 @@
 {
- "catalogVersion": 20261231,
+ "catalogVersion": 20261232,
  "updatedAt": "2026-12-26",
  "groups": [
   {
@@ -46955,13 +46955,17 @@
     {
      "code": "M2101K6P",
      "name": "Redmi Note 10 Pro Max"
+    },
+    {
+     "code": "M2003J6A1G",
+     "name": "Redmi Note 9S"
     }
    ],
    "confidence": "conditional",
-   "note": "بطارية 5020 مللي أمبير برمز BN53 للنسخة العالمية. القوائم متداخلة بين رموز BN52 وBN53 وBM57 بحسب المنطقة والطراز القريب، فطابق الرمز المطبوع على البطارية القديمة وموصّل الشريط قبل التركيب.",
+   "note": "بطارية 5020 مللي أمبير برمز BN53 للنسخة العالمية. القوائم متداخلة بين رموز BN52 وBN53 وBM57 بحسب المنطقة والطراز القريب، فطابق الرمز المطبوع على البطارية القديمة وموصّل الشريط قبل التركيب. مجرّبة بالورشة: BN53 تركب أيضاً على ريدمي Note 9S بديلاً عن بطاريته الأصلية BN55؛ قارن الموصّل والموضع واختبر الشحن قبل التثبيت.",
    "notCompatible": "نسخة نوت 10 برو الصينية بطاريتها BM57، ونوت 9 برو بطاريته BN52.",
    "titleEn": "Redmi Note 10 Pro / Note 10 Pro Max global battery - BN53",
-   "noteEn": "5020mAh battery, code BN53, for the global version. Listings overlap between codes BN52, BN53 and BM57 depending on region and close models; match the code printed on the old battery and the flex connector before fitting.",
+   "noteEn": "5020mAh battery, code BN53, for the global version. Listings overlap between codes BN52, BN53 and BM57 depending on region and close models; match the code printed on the old battery and the flex connector before fitting. Workshop-tested: BN53 also fits the Redmi Note 9S in place of its original BN55 battery; compare connector and position and test charging before fixing.",
    "notCompatibleEn": "Chinese Note 10 Pro battery is BM57, and Note 9 Pro battery is BN52."
   },
   {
@@ -73598,6 +73602,28 @@
    "titleEn": "Connector Type-C port Y03 family — Vivo Y03 / Vivo Y18 and others",
    "noteEn": "Bare Type-C port; the full charging board may differ in microphone position between models. Match the code printed on the original part and the device model code before fitting, and test before final closing.",
    "notCompatibleEn": ""
+  },
+  {
+   "slug": "bat-bn55",
+   "title": "بطارية ريدمي Note 9S — BN55 (وتركب BN53 بديلاً)",
+   "partType": "battery",
+   "partCode": "BN55 / BN53",
+   "brands": [
+    "Xiaomi",
+    "Redmi"
+   ],
+   "models": [
+    {
+     "code": "M2003J6A1G",
+     "name": "Redmi Note 9S"
+    }
+   ],
+   "confidence": "confirmed",
+   "note": "البطارية الأصلية لريدmi Note 9S هي BN55 بسعة 5020 مللي أمبير. مجرّبة بالورشة: بطارية BN53 تركب على Note 9S بديلاً عن BN55 وتعمل. قبل التثبيت قارن موصّل الشريط وطوله وموضع البطارية في الإطار، واختبر الشحن ونسبة البطارية بعد التركيب.",
+   "notCompatible": "لا تخلط مع BN52 الخاصة بنوت 9 برو، ولا مع BN54 الخاصة بنوت 9. توافق BN53 مجرّب على Note 9S تحديداً، فلا توسّعه لطراز آخر دون تجربة.",
+   "titleEn": "Redmi Note 9S battery - BN55 (BN53 fits as substitute)",
+   "noteEn": "The original Redmi Note 9S battery is BN55, 5020mAh. Workshop-tested: a BN53 battery fits the Note 9S in place of BN55 and works. Before fixing, compare the flex connector, its length and the battery position in the frame, and test charging and battery percentage after fitting.",
+   "notCompatibleEn": "Do not confuse with BN52 for Note 9 Pro or BN54 for Note 9. BN53 fit is workshop-tested on the Note 9S specifically; do not extend it to another model without testing."
   }
  ]
 }
