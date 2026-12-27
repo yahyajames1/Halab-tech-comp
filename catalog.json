@@ -1,6 +1,6 @@
 {
- "catalogVersion": 20261232,
- "updatedAt": "2026-12-26",
+ "catalogVersion": 20261233,
+ "updatedAt": "2026-12-27T20:13:21.077935+00:00",
  "groups": [
   {
    "slug": "samsung-a12-screen",
@@ -903,36 +903,6 @@
    "notCompatibleEn": "Rely on the full XT code with suffix — the same trade name may hide different hardware by region."
   },
   {
-   "slug": "oppo-a5s-screen",
-   "title": "شاشة أوبو A5s / A12 / A7",
-   "partType": "screen",
-   "partCode": "",
-   "brands": [
-    "Oppo",
-    "Realme"
-   ],
-   "models": [
-    {
-     "code": "CPH1909",
-     "name": "Oppo A5s"
-    },
-    {
-     "code": "CPH2083",
-     "name": "Oppo A12"
-    },
-    {
-     "code": "CPH1901",
-     "name": "Oppo A7"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "مثال مذكور بأدلة التوافق كشاشة مشتركة بين أجهزة شقيقة. طابق الشريط المرن قبل التثبيت",
-   "notCompatible": "A12 هنا أوبو ليست سامسونج — تنبيه للبراند قبل الطلب",
-   "titleEn": "Oppo A5s / A12 / A7 screen",
-   "noteEn": "A known shared screen between sister devices. Match the flex cable before fitting.",
-   "notCompatibleEn": "A12 here is Oppo, not Samsung — check the brand before ordering."
-  },
-  {
    "slug": "ic-mt6357crv",
    "title": "دارة متكاملة للطاقة MT6357CRV (ميدياتك)",
    "partType": "ic",
@@ -1688,10 +1658,10 @@
     }
    ],
    "confidence": "conditional",
-   "note": "اختبر برمز المصنع *#*#90#*#* بعد التركيب",
+   "note": "اختبر برمز المصنع *#*#90#*#* بعد التركيب تنبيه فخ: Smart 10 HD برمز X6525D من عائلة X6525 هذه (38 طرفاً) وليس من عائلة Smart 10 برمز X6725 (40 طرفاً) — لا تخلط بينهما، وعدّ أطراف الموصل قبل التركيب.",
    "notCompatible": "وعائلة Smart 10/Hot 60 5G (X6725/X6726) فلاتتها 40 بن، عائلة ثانية. احمِ شريط مرن البصمة الجانبية عند رفع الإطار",
    "titleEn": "Infinix Smart 8 / Hot 40i / Tecno Spark 20 screen (X6525)",
-   "noteEn": "Test with factory code *#*#90#*#* after fitting.",
+   "noteEn": "Test with factory code *#*#90#*#* after fitting. Trap warning: Smart 10 HD (X6525D) belongs to this X6525 family (38-pin), not the Smart 10 (X6725) family (40-pin) — do not mix them, and count the connector pins before fitting.",
    "notCompatibleEn": "The Smart 10/Hot 60 5G family (X6725/X6726) has a 40-pin flex, a different family. Protect the side-fingerprint flex when lifting the frame."
   },
   {
@@ -2125,8 +2095,8 @@
    "note": "",
    "notCompatible": "Smart 4 Plus (X680D) شاشتها أكبر — مجموعة Hot 9 Play",
    "titleEn": "Infinix Smart 4 / Tecno Spark 4 Lite / Pop 3 Plus screen",
-   "noteEn": "",
-   "notCompatibleEn": "Smart 4 Plus (X680D) has a larger screen — Hot 9 Play group."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Smart 4 Plus (X680D) has a larger screen — Hot 9 Play group. Match code X653 / KC8 / BB4"
   },
   {
    "slug": "tr-camon17-spark7pro-screen",
@@ -2508,10 +2478,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "Spark 5/Spark 6 العاديين شاشات مختلفة عن نسخ Air",
+   "notCompatible": "Spark 5/Spark 6 العاديين شاشات مختلفة عن نسخ Air Spark 5 / 6 العادية أصغر",
    "titleEn": "Tecno Spark 5 Air / Spark 6 Air / Pouvoir 4 screen",
-   "noteEn": "",
-   "notCompatibleEn": "Regular Spark 5/Spark 6 have different screens from the Air versions."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Regular Spark 5/Spark 6 have different screens from the Air versions. Regular Spark 5 / 6 are smaller"
   },
   {
    "slug": "tr-hot8-spark4-camon12-screen",
@@ -2774,8 +2744,8 @@
    "note": "",
    "notCompatible": "Camon 19 Neo (CH6i) مع عائلة Hot 11S — مختلفة",
    "titleEn": "Tecno Camon 19 / 19 Pro / 19 Pro 5G screen",
-   "noteEn": "",
-   "notCompatibleEn": "Camon 19 Neo (CH6i) goes with the Hot 11S family — different."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Camon 19 Neo (CH6i) goes with the Hot 11S family — different. Match code CI6 / CI8 / CI7"
   },
   {
    "slug": "tr-camon30-note40-screen",
@@ -2836,10 +2806,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "Hot 9 العادي (X655) مع عائلة S5 — مختلف",
+   "notCompatible": "Hot 9 العادي (X655) مع عائلة S5 — مختلف Hot 9 العادية شاشة مختلفة",
    "titleEn": "Infinix Hot 9 Play / Smart 4 Plus screen",
-   "noteEn": "",
-   "notCompatibleEn": "Regular Hot 9 (X655) goes with the S5 family — different."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Regular Hot 9 (X655) goes with the S5 family — different. Regular Hot 9 screen differs"
   },
   {
    "slug": "tr-hot10play-screen",
@@ -3008,8 +2978,8 @@
    "note": "شاشة واحدة تجمع Infinix Note 10 وNote 11i وTecno Pova 2 وPova 3 وPova 5G. قارن رمز الشاشة والفلاتة مع القطعة القديمة واختبر اللمس والإضاءة قبل الإغلاق، فقد تختلف جودة الشاشات البديلة بين دفعة وأخرى.",
    "notCompatible": "طابق نوع اللوحة على القطعة القديمة",
    "titleEn": "Infinix Note 10 / Tecno Pova 2 / Pova 3 screen",
-   "noteEn": "One screen covers Infinix Note 10 and Note 11i and Tecno Pova 2, Pova 3 and Pova 5G. Compare the screen code and flex with the old part and test touch and backlight before closing, as replacement screen quality may differ between batches.",
-   "notCompatibleEn": "Match the panel type on the old part."
+   "noteEn": "One screen covers Infinix Note 10 and Note 11i and Tecno Pova 2, Pova 3 and Pova 5G. Compare the screen code and flex with the old part and test touch and backlight before closing, as replacement screen quality may differ between batches. Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Match the panel type on the old part. Note 10 Pro has higher refresh rate — test before fitting"
   },
   {
    "slug": "tr-gt10pro-camon20-screen",
@@ -3428,14 +3398,18 @@
     {
      "code": "S681LN",
      "name": "itel S23 Plus"
+    },
+    {
+     "code": "",
+     "name": "Infinix Zero 30"
     }
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "شاشة منحنية — إطارها خاص، والبصمة تحت الشاشة تحتاج تاختبرة قبل التثبيت",
+   "notCompatible": "شاشة منحنية — إطارها خاص، والبصمة تحت الشاشة تحتاج تاختبرة قبل التثبيت قارن الانحناء والإطار",
    "titleEn": "Infinix Zero 30 curved / itel S23 Plus screen",
-   "noteEn": "",
-   "notCompatibleEn": "Curved screen — its frame is specific, and under-display fingerprint needs testing before fitting."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Curved screen — its frame is specific, and under-display fingerprint needs testing before fitting. Compare curvature and frame"
   },
   {
    "slug": "tr-camon40-note50pro-screen",
@@ -3872,10 +3846,10 @@
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "A01 العادي (SM-A015) أكبر ومختلف",
+   "notCompatible": "A01 العادي (SM-A015) أكبر ومختلف A01 العادية أكبر — لا تتوافق",
    "titleEn": "Samsung A01 Core / M01 Core screen",
-   "noteEn": "",
-   "notCompatibleEn": "Regular A01 (SM-A015) is larger and different."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Regular A01 (SM-A015) is larger and different. Regular A01 is larger — not compatible"
   },
   {
    "slug": "samsung-a01-m01-screen",
@@ -3897,10 +3871,10 @@
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "A01 Core أصغر — مجموعة ثانية",
+   "notCompatible": "A01 Core أصغر — مجموعة ثانية A01 Core شاشة أصغر — لا تتوافق",
    "titleEn": "Samsung A01 / M01 screen",
-   "noteEn": "",
-   "notCompatibleEn": "A01 Core is smaller — a different group."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "A01 Core is smaller — a different group. A01 Core screen is smaller — not compatible"
   },
   {
    "slug": "samsung-a22-5g-screen",
@@ -3926,10 +3900,10 @@
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "A22 4G AMOLED مختلفة — لا تخلط",
+   "notCompatible": "A22 4G AMOLED مختلفة — لا تخلط A22 4G شاشة AMOLED مختلفة تماماً",
    "titleEn": "Samsung A22 5G / F42 5G / A22s screen",
-   "noteEn": "",
-   "notCompatibleEn": "A22 4G AMOLED is different — do not mix."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "A22 4G AMOLED is different — do not mix. A22 4G AMOLED screen is completely different"
   },
   {
    "slug": "samsung-a05s-m14-screen",
@@ -3947,14 +3921,18 @@
     {
      "code": "SM-M145",
      "name": "Galaxy M14 4G"
+    },
+    {
+     "code": "",
+     "name": "Galaxy M14"
     }
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "A05 العادي (HD+) وM14 5G شاشات مختلفة — A05s ‏FHD+ 90Hz",
+   "notCompatible": "A05 العادي (HD+) وM14 5G شاشات مختلفة — A05s ‏FHD+ 90Hz M14 5G شاشة مختلفة",
    "titleEn": "Samsung A05s / M14 4G screen",
-   "noteEn": "",
-   "notCompatibleEn": "Regular A05 (HD+) and M14 5G have different screens — A05s is FHD+ 90Hz."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Regular A05 (HD+) and M14 5G have different screens — A05s is FHD+ 90Hz. M14 5G screen differs"
   },
   {
    "slug": "samsung-a16-a26-screen",
@@ -4021,10 +3999,10 @@
    ],
    "confidence": "confirmed",
    "note": "الشاشات البديلة دون إطار تجمع Galaxy A24 وGalaxy A25 5G وGalaxy M34 5G وGalaxy F34 5G، أما الشاشة الأصلية مع الإطار فرقمها مختلف لكل جهاز. تأكد من نوع الشاشة المطلوبة وقارن الفلاتة واختبر البصمة قبل الإغلاق.",
-   "notCompatible": "",
+   "notCompatible": "قارن موضع البصمة والشريط المرن قبل التثبيت",
    "titleEn": "Samsung A24 / A25 / M34 / F34 screen",
-   "noteEn": "Replacement screens without frame cover Galaxy A24, Galaxy A25 5G, Galaxy M34 5G and Galaxy F34 5G, while the original screen with frame has a different number for each device. Confirm the required screen type, compare the flex and test fingerprint before closing.",
-   "notCompatibleEn": ""
+   "noteEn": "Replacement screens without frame cover Galaxy A24, Galaxy A25 5G, Galaxy M34 5G and Galaxy F34 5G, while the original screen with frame has a different number for each device. Confirm the required screen type, compare the flex and test fingerprint before closing. Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Compare fingerprint position and flex before fitting"
   },
   {
    "slug": "samsung-a51-screen",
@@ -4402,14 +4380,22 @@
     {
      "code": "SM-A528",
      "name": "Galaxy A52s 5G"
+    },
+    {
+     "code": "",
+     "name": "Galaxy A52"
+    },
+    {
+     "code": "",
+     "name": "Galaxy A52s"
     }
    ],
    "confidence": "conditional",
    "note": "",
    "notCompatible": "معدل التحديث يختلف (90Hz مقابل 120Hz) — البديلة قد تشتغل بتحديث أقل، نبّه اللعميل واختبر",
    "titleEn": "Samsung A52 / A52 5G / A52s screen",
-   "noteEn": "",
-   "notCompatibleEn": "Refresh rate differs (90Hz vs 120Hz) — the replacement may run at a lower rate; warn the customer and test."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Refresh rate differs (90Hz vs 120Hz) — the replacement may run at a lower rate; warn the customer and test. Match code SM-A525 / A526 / A528"
   },
   {
    "slug": "samsung-m52-m54-screen",
@@ -4439,10 +4425,10 @@
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "قائمة مشتركة واسعة — طابق الإطار والموصل، فبعضها يختلف بالتفاصيل",
+   "notCompatible": "قائمة مشتركة واسعة — طابق الإطار والموصل، فبعضها يختلف بالتفاصيل قارن فتحة الكاميرا والإطار قبل التثبيت",
    "titleEn": "Samsung M52 / M53 / M54 / F54 screen",
-   "noteEn": "",
-   "notCompatibleEn": "Wide shared list — match frame and connector, as some differ in details."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Wide shared list — match frame and connector, as some differ in details. Compare camera hole and frame before fitting"
   },
   {
    "slug": "xiaomi-13t-screen",
@@ -4619,9 +4605,9 @@
    "partType": "screen",
    "partCode": "23129RN51X family",
    "brands": [
-    "Xiaomi",
+    "Poco",
     "Redmi",
-    "Poco"
+    "Xiaomi"
    ],
    "models": [
     {
@@ -4639,10 +4625,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "A3 Pro مع عائلة 14C — مختلفة",
+   "notCompatible": "A3 Pro مع عائلة 14C — مختلفة ريدmi A3 Pro نسخة مختلفة — طابق الرمز",
    "titleEn": "Redmi A3 / A3x / Poco C61 screen",
-   "noteEn": "",
-   "notCompatibleEn": "A3 Pro goes with the 14C family — different."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "A3 Pro goes with the 14C family — different. Redmi A3 Pro is a different version — match code"
   },
   {
    "slug": "redmi-note9s-screen",
@@ -4745,8 +4731,8 @@
    "partType": "screen",
    "partCode": "",
    "brands": [
-    "Xiaomi",
-    "Redmi"
+    "Redmi",
+    "Xiaomi"
    ],
    "models": [
     {
@@ -4760,10 +4746,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "Mi A2 العادي شاشتها مختلفة",
+   "notCompatible": "Mi A2 العادي شاشتها مختلفة Redmi 6 / 6A شاشة مختلفة المقاس",
    "titleEn": "Redmi 6 Pro / Mi A2 Lite screen",
-   "noteEn": "",
-   "notCompatibleEn": "Regular Mi A2 has a different screen."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Regular Mi A2 has a different screen. Redmi 6 / 6A screen differs in size"
   },
   {
    "slug": "redmi-8-screen",
@@ -5614,9 +5600,9 @@
    "partType": "screen",
    "partCode": "25078PC3EE family",
    "brands": [
-    "Xiaomi",
+    "Poco",
     "Redmi",
-    "Poco"
+    "Xiaomi"
    ],
    "models": [
     {
@@ -5626,14 +5612,22 @@
     {
      "code": "25078PC3EY",
      "name": "Poco C85 4G"
+    },
+    {
+     "code": "",
+     "name": "Poco C85"
+    },
+    {
+     "code": "",
+     "name": "Redmi 15C"
     }
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "تنبيه لإصدار المنطقة (EU مقابل غير EU) — قد تختلف الشاشة. وبطاريتهام BN68 مختلفة عن 14C",
+   "notCompatible": "تنبيه لإصدار المنطقة (EU مقابل غير EU) — قد تختلف الشاشة. وبطاريتهام BN68 مختلفة عن 14C طابق نسخة 4G و5G والموصل",
    "titleEn": "Redmi 15C / Poco C85 screen (dual flex)",
-   "noteEn": "",
-   "notCompatibleEn": "Warning on region version (EU vs non-EU) — the screen may differ. Their BN68 battery differs from 14C."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Warning on region version (EU vs non-EU) — the screen may differ. Their BN68 battery differs from 14C. Match 4G and 5G version and connector"
   },
   {
    "slug": "redmi-note9-10x-screen",
@@ -5641,8 +5635,8 @@
    "partType": "screen",
    "partCode": "M2003J15 family",
    "brands": [
-    "Xiaomi",
-    "Redmi"
+    "Redmi",
+    "Xiaomi"
    ],
    "models": [
     {
@@ -5652,14 +5646,18 @@
     {
      "code": "M2003J15SC",
      "name": "Redmi 10X 4G"
+    },
+    {
+     "code": "",
+     "name": "Redmi 10X"
     }
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "Note 9 4G نسخة الصين (M2010J19) مع بوكو M3 — مختلفة. و10X 5G/Pro مختلفتان",
+   "notCompatible": "Note 9 4G نسخة الصين (M2010J19) مع بوكو M3 — مختلفة. و10X 5G/Pro مختلفتان Note 9 Pro / 9S شاشة مختلفة",
    "titleEn": "Redmi Note 9 / Redmi 10X 4G screen",
-   "noteEn": "",
-   "notCompatibleEn": "Note 9 4G China version (M2010J19) goes with Poco M3 — different. 10X 5G/Pro are different."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Note 9 4G China version (M2010J19) goes with Poco M3 — different. 10X 5G/Pro are different. Note 9 Pro / 9S screen differs"
   },
   {
    "slug": "redmi-a7pro-poco-c81-screen",
@@ -5852,8 +5850,8 @@
    "note": "",
    "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
    "titleEn": "Infinix Battery BL-51BX (Note 8)",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ"
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ Match code X692 / X682"
   },
   {
    "slug": "bat-bl49ft-jx",
@@ -6131,10 +6129,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "بعض الطرازات تحتاج تبديل شريط مرن البطارية حسب الفنيين — قارن طول الشريط المرن ومكان الموصل عائلة X6525D بموصل شاشة 38 سناً مختلفة — أكّد رمز الجهاز كاملاً لا تعمّم الإضافة على Spark 50C أو Pop 20C دون قراءة رمز البطارية الأصلية؛ فالرموز الإقليمية متعددة.",
+   "notCompatible": "بعض الطرازات تحتاج تبديل شريط مرن البطارية حسب الفنيين — قارن طول الشريط المرن ومكان الموصل عائلة X6525D بموصل شاشة 38 سناً مختلفة — أكّد رمز الجهاز كاملاً لا تعمّم الإضافة على Spark 50C أو Pop 20C دون قراءة رمز البطارية الأصلية؛ فالرموز الإقليمية متعددة. قارن موضع الموصل — عائلة X6525 قريبة",
    "titleEn": "Transsion Battery BL-49NT / BL-49NX 5000mAh",
-   "noteEn": "",
-   "notCompatibleEn": "Some models need the battery flex cable swapped, per technicians — compare flex length and connector position. The X6525D family with a 38-pin screen connector is different — confirm the full device code. Do not generalize this addition to Spark 50C or Pop 20C without reading the original battery code; regional codes are numerous."
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Some models need the battery flex cable swapped, per technicians — compare flex length and connector position. The X6525D family with a 38-pin screen connector is different — confirm the full device code. Do not generalize this addition to Spark 50C or Pop 20C without reading the original battery code; regional codes are numerous. Compare connector position — X6525 family is close"
   },
   {
    "slug": "bat-bl58hi",
@@ -6189,14 +6187,18 @@
     {
      "code": "KL8",
      "name": "Tecno Spark 30 5G"
+    },
+    {
+     "code": "",
+     "name": "Tecno Spark 30"
     }
    ],
    "confidence": "confirmed",
    "note": "",
    "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
    "titleEn": "Tecno Battery BL-5ABT 5000mAh",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ"
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ Match code KI5 / KL6"
   },
   {
    "slug": "bat-bl49kx",
@@ -6243,10 +6245,10 @@
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف Hot 12i / 12 Play تختلف",
    "titleEn": "Infinix Battery BL-49LX (Hot 12 / Hot 20S)",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ"
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ Hot 12i / 12 Play differ"
   },
   {
    "slug": "bat-bl50fx",
@@ -6567,10 +6569,10 @@
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف قارن طول الشريط المرن",
    "titleEn": "Xiaomi Battery BM4F (Mi 9 Lite / CC9 / A3)",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ"
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ Compare flex length"
   },
   {
    "slug": "bat-bm4p",
@@ -6930,8 +6932,8 @@
    "partType": "battery",
    "partCode": "BN51",
    "brands": [
-    "Xiaomi",
-    "Redmi"
+    "Redmi",
+    "Xiaomi"
    ],
    "models": [
     {
@@ -6949,10 +6951,10 @@
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "Redmi 8 تظهر أيضاً BN46 بقوائم ثانية — الملصق يحسم",
+   "notCompatible": "Redmi 8 تظهر أيضاً BN46 بقوائم ثانية — الملصق يحسم 8A Pro نفس العائلة — طابق الرمز",
    "titleEn": "Xiaomi Battery BN51 5000mAh (Redmi 8 / 8A)",
-   "noteEn": "",
-   "notCompatibleEn": "Redmi 8 also appears as BN46 in other lists — the label decides"
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Redmi 8 also appears as BN46 in other lists — the label decides 8A Pro is same family — match code"
   },
   {
    "slug": "bat-bn52",
@@ -7586,14 +7588,26 @@
     {
      "code": "SM-A528",
      "name": "Galaxy A52s 5G"
+    },
+    {
+     "code": "",
+     "name": "Galaxy S20 FE"
+    },
+    {
+     "code": "",
+     "name": "Galaxy A52"
+    },
+    {
+     "code": "",
+     "name": "Galaxy A52s"
     }
    ],
    "confidence": "confirmed",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف طابق الرمز — نسخ FE تختلف",
    "titleEn": "Samsung Battery EB-BG781ABY 4500mAh (S20 FE / A52)",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ"
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ Match code — FE versions differ"
   },
   {
    "slug": "bat-eb-bm207aby",
@@ -7781,11 +7795,11 @@
     }
    ],
    "confidence": "conditional",
-   "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف انتبه لاختلاف اللاحقة في بعض القوائم EB-BA566ABY؛ طابق الرمز الكامل والموصل ولا تعتمد على السعة وحدها. سامسونج M56 بطاريته EB-BM526ABY مختلفة، فلا تُستبدل مع F56.",
+   "note": "قارن حجم البطارية ومكان الموصل وطول الشريط مرن قبل التركيب، واختبر الشحن بعد التثبيت.",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف انتبه لاختلاف اللاحقة في بعض القوائم EB-BA566ABY؛ طابق الرمز الكامل والموصل ولا تعتمد على السعة وحدها. سامسونج M56 بطاريته EB-BM526ABY مختلفة، فلا تُستبدل مع F56. لا تعمّم التوافق على شريط مرن الأزرار الجانبية، فهي مختلفة بين A36 وA37.",
    "titleEn": "Samsung Battery EB-BA566ASE (A36 / A56)",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ Note the different suffix in some lists, EB-BA566ABY; match the full code and connector and do not rely on capacity alone. Samsung M56 battery is EB-BM526ABY, different, so it cannot be swapped with F56."
+   "noteEn": "Compare battery size, connector position and flex cable length before fitting, and test charging after fixing.",
+   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ Note the different suffix in some lists, EB-BA566ABY; match the full code and connector and do not rely on capacity alone. Samsung M56 battery is EB-BM526ABY, different, so it cannot be swapped with F56. Do not extend compatibility to side-button flex cable, as it differs between A36 and A37."
   },
   {
    "slug": "bat-eb-ba217aby",
@@ -10540,14 +10554,18 @@
     {
      "code": "CPH2059",
      "name": "Oppo A92"
+    },
+    {
+     "code": "",
+     "name": "Oppo A72"
     }
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "A72 5G وA92s 5G مجموعات ثانية",
+   "notCompatible": "A72 5G وA92s 5G مجموعات ثانية نسخ 5G من نفس الأسماء شاشات مختلفة",
    "titleEn": "Screen Oppo A52 / A72 4G / A92",
-   "noteEn": "",
-   "notCompatibleEn": "A72 5G and A92s 5G are different groups"
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "A72 5G and A92s 5G are different groups 5G versions with same names have different screens"
   },
   {
    "slug": "oppo-reno-curved-screen",
@@ -11583,10 +11601,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف فيفو Y400 الأساسي شاشته مسطحة مختلفة، فلا يتوافق مع نسخة برو.",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف فيفو Y400 الأساسي شاشته مسطحة مختلفة، فلا يتوافق مع نسخة برو. قارن انحناء الحواف والإطار",
    "titleEn": "Screen Vivo V40e / T3 Pro / iQOO Z9s / Z9s Pro",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ The base Vivo Y400 has a different flat screen, so it does not fit the Pro version."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — the frame and regional variant may differ The base Vivo Y400 has a different flat screen, so it does not fit the Pro version. Compare edge curvature and frame"
   },
   {
    "slug": "vivo-x30-screen",
@@ -12599,8 +12617,8 @@
    "note": "",
    "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
    "titleEn": "Screen iQOO 12 / 12 Pro / Neo 9 / Neo 9 Pro / Vivo X100s",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ"
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ Pro versions differ in refresh rate — test before fitting"
   },
   {
    "slug": "vivo-v21-t1pro-v25-screen",
@@ -12792,8 +12810,8 @@
    "partType": "screen",
    "partCode": "Punch-hole",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -12815,10 +12833,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "X9a/X9b شاشات منحنية مختلفة لا تركب على Honor X30i ولا X30 Max.",
+   "notCompatible": "X9a/X9b شاشات منحنية مختلفة لا تركب على Honor X30i ولا X30 Max. X9a شاشة منحنية مختلفة",
    "titleEn": "Screen Honor X9 / Magic4 Lite / X9 5G",
-   "noteEn": "",
-   "notCompatibleEn": "X9a/X9b have different curved screens. Does not fit Honor X30i or X30 Max."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "X9a/X9b have different curved screens. Does not fit Honor X30i or X30 Max. X9a curved screen differs"
   },
   {
    "slug": "honor-x7c-x7d-screen",
@@ -12826,8 +12844,8 @@
    "partType": "screen",
    "partCode": "Punch-hole",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -12849,10 +12867,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف طابق نسخة 4G و5G",
    "titleEn": "Screen Honor X7c / X7c 5G / X7d / X7d 5G",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ"
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ Match 4G and 5G version"
   },
   {
    "slug": "honor-x7-play6t-screen",
@@ -12860,8 +12878,8 @@
    "partType": "screen",
    "partCode": "Notch LCD",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -12871,14 +12889,18 @@
     {
      "code": "CMA-AN00",
      "name": "Honor Play 6T"
+    },
+    {
+     "code": "",
+     "name": "Honor X7"
     }
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "X7a/X7b/X7c أجيال ثانية",
+   "notCompatible": "X7a/X7b/X7c أجيال ثانية X7a / X7b تختلف",
    "titleEn": "Screen Honor X7 4G / Play 6T",
-   "noteEn": "",
-   "notCompatibleEn": "X7a/X7b/X7c are other generations."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "X7a/X7b/X7c are other generations. X7a / X7b differ"
   },
   {
    "slug": "honor-x5-x6a-screen",
@@ -12886,8 +12908,8 @@
    "partType": "screen",
    "partCode": "Notch LCD",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -12917,10 +12939,10 @@
    ],
    "confidence": "conditional",
    "note": "شاشة X5b وX5b Plus نفس لوحة X5 Plus مقاس 6.56 بوصة؛ طابق رمز الجهاز GFY قبل التثبيت",
-   "notCompatible": "X6/X6b/X8 5G بعض القوائم تضيفها — تحقق من الشريط المرن",
+   "notCompatible": "X6/X6b/X8 5G بعض القوائم تضيفها — تحقق من الشريط المرن قارن قصة النوتش",
    "titleEn": "Screen Honor X5 / X5 Plus / X6a / Play 40",
-   "noteEn": "X5b and X5b Plus use the same 6.56-inch panel as X5 Plus; match the GFY device code before fitting.",
-   "notCompatibleEn": "Some listings add X6/X6b/X8 5G — check the flex cable."
+   "noteEn": "X5b and X5b Plus use the same 6.56-inch panel as X5 Plus; match the GFY device code before fitting. Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Some listings add X6/X6b/X8 5G — check the flex cable. Compare notch cutout"
   },
   {
    "slug": "huawei-nova7-p40lite5g-screen",
@@ -13012,8 +13034,8 @@
    "partType": "screen",
    "partCode": "Punch-hole",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -13061,12 +13083,12 @@
      "code": ""
     }
    ],
-   "confidence": "disputed",
+   "confidence": "conditional",
    "note": "",
-   "notCompatible": "المقاسات متقاربة لكن الإطار والشريط المرن تختلف بين الأجيال — القائمة تدمجها، اختبر قبل التثبيت Honor X8b ‏LLY وX8 ‏TFY ليستا من عائلة CRT هذه رغم تقارب المقاس. هونر X8 وX8a و90 Lite شاشاتها مختلفة في التقنية والحجم، فلا تُستبدل مع هذه المجموعة رغم تقارب الأسماء. تنبيه: تقنية لوحة X8b مختلفة عن X8/X8a، لا تعمم التوافق دون مطابقة الرمز.",
+   "notCompatible": "المقاسات متقاربة لكن الإطار والشريط المرن تختلف بين الأجيال — القائمة تدمجها، اختبر قبل التثبيت Honor X8b ‏LLY وX8 ‏TFY ليستا من عائلة CRT هذه رغم تقارب المقاس. هونر X8 وX8a و90 Lite شاشاتها مختلفة في التقنية والحجم، فلا تُستبدل مع هذه المجموعة رغم تقارب الأسماء. تنبيه: تقنية لوحة X8b مختلفة عن X8/X8a، لا تعمم التوافق دون مطابقة الرمز. X8 5G تختلف عن X8 4G",
    "titleEn": "Screen Honor X8 / X8a / X8b",
-   "noteEn": "",
-   "notCompatibleEn": "Sizes are close but frame and flex cable differ between generations — the listing merges them; test before fitting. Honor X8b LLY and X8 TFY are not from this CRT family despite similar size. Honor X8, X8a and 90 Lite screens differ in technology and size, so do not substitute them with this group despite similar names. Warning: X8b panel technology differs from X8/X8a; do not generalize compatibility without matching the code."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Sizes are close but frame and flex cable differ between generations — the listing merges them; test before fitting. Honor X8b LLY and X8 TFY are not from this CRT family despite similar size. Honor X8, X8a and 90 Lite screens differ in technology and size, so do not substitute them with this group despite similar names. Warning: X8b panel technology differs from X8/X8a; do not generalize compatibility without matching the code. X8 5G differs from X8 4G"
   },
   {
    "slug": "huawei-nova-y60-enjoy20-screen",
@@ -13100,8 +13122,8 @@
    "partType": "screen",
    "partCode": "Punch-hole",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -13119,10 +13141,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف قارن التحديث والإطار",
    "titleEn": "Screen Honor X40 / X40i / X40 GT",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ"
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ Compare refresh rate and frame"
   },
   {
    "slug": "honor-x9a-magic5lite-screen",
@@ -13190,8 +13212,8 @@
    "partType": "screen",
    "partCode": "Notch LCD",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -13209,10 +13231,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف 8X شاشة أكبر",
    "titleEn": "Screen Honor 8A / Play 8A / 8A Pro",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ"
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ 8X screen is larger"
   },
   {
    "slug": "huawei-nova5t-honor20-screen",
@@ -13220,8 +13242,8 @@
    "partType": "screen",
    "partCode": "Punch-hole",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -13247,10 +13269,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف لا توسّع المجموعة لطرازات Nova أخرى بدون تاختبرة.",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف لا توسّع المجموعة لطرازات Nova أخرى بدون تاختبرة. قارن موضع كاميرا الثقب",
    "titleEn": "Screen Huawei Nova 5T / Honor 20 / 20s / 20 Pro",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ Do not extend the group to other Nova models without testing."
+   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
+   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ Do not extend the group to other Nova models without testing. Compare punch-hole camera position"
   },
   {
    "slug": "huawei-nova-y70-screen",
@@ -14353,10 +14375,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "مزدوجة الخلية — شاحن Warp فقط",
+   "notCompatible": "مزدوجة الخلية — شاحن Warp فقط بطارية مزدوجة الخلية — طابق الموصلين",
    "titleEn": "Battery OnePlus BLP801 dual-cell 4500mAh (8T / 9R)",
-   "noteEn": "",
-   "notCompatibleEn": "Dual-cell — Warp charger only."
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Dual-cell — Warp charger only. Dual-cell battery — match both connectors"
   },
   {
    "slug": "bat-blp685",
@@ -14585,8 +14607,8 @@
    "note": "",
    "notCompatible": "",
    "titleEn": "Battery Vivo BA33 5000mAh (Y18 / Y03 / Y28e)",
-   "noteEn": "",
-   "notCompatibleEn": ""
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Match code V2435 / V2332"
   },
   {
    "slug": "bat-vivo-ba45",
@@ -15014,8 +15036,8 @@
    "partType": "battery",
    "partCode": "HB496590EFW",
    "brands": [
-    "Huawei",
-    "Honor"
+    "Honor",
+    "Huawei"
    ],
    "models": [
     {
@@ -15053,10 +15075,10 @@
    ],
    "confidence": "conditional",
    "note": "",
-   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
+   "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف X8 4G بطارية مختلفة",
    "titleEn": "Battery Huawei HB496590EFW 5000mAh (Honor X7 / X6 / X8 5G)",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ"
+   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
+   "notCompatibleEn": "Do not extend this group to an unlisted model without bench testing — frame and regional version may differ X8 4G battery differs"
   },
   {
    "slug": "bat-hb5168a4eiw",
@@ -20064,11 +20086,11 @@
     }
    ],
    "confidence": "conditional",
-   "note": "",
+   "note": "قارن نقاط التلامس والحشوة، وافحص الصوت قبل الإغلاق",
    "notCompatible": "لا توسّع المجموعة لطراز غير مذكور بدون تاختبرة على الطاولة — الإطار والنسخة الإقليمية قد تختلف",
    "titleEn": "Speaker Vivo Y22 / Y22s / Y33",
-   "noteEn": "",
-   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — frame and regional version may differ"
+   "noteEn": "Compare the contact points and gasket, and test the sound before closing.",
+   "notCompatibleEn": "Do not extend the group to an unlisted model without bench testing — frame and regional version may differ Standard Y22: test before closing."
   },
   {
    "slug": "speaker-note11-buzzer",
@@ -20521,11 +20543,11 @@
     }
    ],
    "confidence": "conditional",
-   "note": "",
-   "notCompatible": "OCA للتجديد فقط — طابق قصة الكاميرا قبل الكبس",
+   "note": "قارن قصة النوتش والكاميرا على الشاشة قبل الكبس",
+   "notCompatible": "OCA للتجديد فقط — طابق قصة الكاميرا قبل الكبس قارن قصة الثقب",
    "titleEn": "OCA glass Smart 8 Plus / Smart 8 / Hot 40i / Spark 20 / Pop 8 / itel A70",
-   "noteEn": "",
-   "notCompatibleEn": "OCA for refurbishing only — match camera cutout before pressing"
+   "noteEn": "Compare the notch and camera cutout on the screen before pressing.",
+   "notCompatibleEn": "OCA for refurbishing only — match camera cutout before pressing Compare hole cutout."
   },
   {
    "slug": "oca-samsung-a02-a12-a32",
@@ -21131,63 +21153,6 @@
    "notCompatibleEn": "13T Pro has higher refresh rate — test refresh rate and brightness before fitting"
   },
   {
-   "slug": "scr3-pococ61-redmia3",
-   "title": "شاشة بوكو C61 / ريدمي A3 / A3x",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Xiaomi",
-    "Redmi",
-    "Poco"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Poco C61"
-    },
-    {
-     "code": "",
-     "name": "Redmi A3"
-    },
-    {
-     "code": "",
-     "name": "Redmi A3x"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "ريدmi A3 Pro نسخة مختلفة — طابق الرمز",
-   "titleEn": "Screen Poco C61 / Redmi A3 / A3x",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Redmi A3 Pro is a different version — match code"
-  },
-  {
-   "slug": "scr3-redmi6pro-a2lite",
-   "title": "شاشة ريدمي 6 Pro / Mi A2 Lite",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Xiaomi",
-    "Redmi"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Redmi 6 Pro"
-    },
-    {
-     "code": "",
-     "name": "Mi A2 Lite"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "Redmi 6 / 6A شاشة مختلفة المقاس",
-   "titleEn": "Screen Redmi 6 Pro / Mi A2 Lite",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Redmi 6 / 6A screen differs in size"
-  },
-  {
    "slug": "scr3-redmi11t",
    "title": "شاشة ريدمي 11T / 11T Pro",
    "partType": "screen",
@@ -21241,59 +21206,6 @@
    "titleEn": "Screen Xiaomi 11 Lite / 11 Lite 5G / 11 Lite NE",
    "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
    "notCompatibleEn": "11 Lite 5G NE differs from 11 Lite 5G in camera — test before fitting"
-  },
-  {
-   "slug": "scr3-pococ85-redmi15c",
-   "title": "شاشة بوكو C85 / ريدمي 15C",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Xiaomi",
-    "Redmi",
-    "Poco"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Poco C85"
-    },
-    {
-     "code": "",
-     "name": "Redmi 15C"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "طابق نسخة 4G و5G والموصل",
-   "titleEn": "Screen Poco C85 / Redmi 15C",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Match 4G and 5G version and connector"
-  },
-  {
-   "slug": "scr3-note9-10x",
-   "title": "شاشة ريدمي Note 9 / Redmi 10X 4G",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Xiaomi",
-    "Redmi"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Redmi Note 9"
-    },
-    {
-     "code": "",
-     "name": "Redmi 10X"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "Note 9 Pro / 9S شاشة مختلفة",
-   "titleEn": "Screen Redmi Note 9 / Redmi 10X 4G",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Note 9 Pro / 9S screen differs"
   },
   {
    "slug": "scr3-note12pro-family",
@@ -21352,197 +21264,6 @@
    "notCompatibleEn": "A53 5G is the common version — match SM-A536"
   },
   {
-   "slug": "scr3-galaxy-a52",
-   "title": "شاشة سامسونج A52 / A52 5G / A52s",
-   "partType": "screen",
-   "partCode": "AMOLED combo",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Galaxy A52"
-    },
-    {
-     "code": "",
-     "name": "Galaxy A52 5G"
-    },
-    {
-     "code": "",
-     "name": "Galaxy A52s"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "طابق رمز SM-A525 / A526 / A528",
-   "titleEn": "Screen Samsung A52 / A52 5G / A52s",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Match code SM-A525 / A526 / A528"
-  },
-  {
-   "slug": "scr3-galaxy-m52-m54",
-   "title": "شاشة سامسونج M52 / M53 / M54",
-   "partType": "screen",
-   "partCode": "AMOLED combo",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Galaxy M52 5G"
-    },
-    {
-     "code": "",
-     "name": "Galaxy M53 5G"
-    },
-    {
-     "code": "",
-     "name": "Galaxy M54 5G"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "قارن فتحة الكاميرا والإطار قبل التثبيت",
-   "titleEn": "Screen Samsung M52 / M53 / M54",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Compare camera hole and frame before fitting"
-  },
-  {
-   "slug": "scr3-galaxy-a05s-m14",
-   "title": "شاشة سامسونج A05s / M14 4G",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Galaxy A05s"
-    },
-    {
-     "code": "",
-     "name": "Galaxy M14"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "M14 5G شاشة مختلفة",
-   "titleEn": "Screen Samsung A05s / M14 4G",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "M14 5G screen differs"
-  },
-  {
-   "slug": "scr3-galaxy-a22-5g-f42",
-   "title": "شاشة سامسونج A22 5G / F42 5G",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Galaxy A22 5G"
-    },
-    {
-     "code": "",
-     "name": "Galaxy F42 5G"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "A22 4G شاشة AMOLED مختلفة تماماً",
-   "titleEn": "Screen Samsung A22 5G / F42 5G",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "A22 4G AMOLED screen is completely different"
-  },
-  {
-   "slug": "scr3-galaxy-a24-a25",
-   "title": "شاشة سامسونج A24 / A25 5G / M34 / F34",
-   "partType": "screen",
-   "partCode": "AMOLED combo",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Galaxy A24"
-    },
-    {
-     "code": "",
-     "name": "Galaxy A25 5G"
-    },
-    {
-     "code": "",
-     "name": "Galaxy M34 5G"
-    },
-    {
-     "code": "",
-     "name": "Galaxy F34 5G"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "قارن موضع البصمة والشريط المرن قبل التثبيت",
-   "titleEn": "Screen Samsung A24 / A25 5G / M34 / F34",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Compare fingerprint position and flex before fitting"
-  },
-  {
-   "slug": "scr3-galaxy-a01-m01",
-   "title": "شاشة سامسونج A01 / M01",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Galaxy A01"
-    },
-    {
-     "code": "",
-     "name": "Galaxy M01"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "A01 Core شاشة أصغر — لا تتوافق",
-   "titleEn": "Screen Samsung A01 / M01",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "A01 Core screen is smaller — not compatible"
-  },
-  {
-   "slug": "scr3-galaxy-a01core",
-   "title": "شاشة سامسونج A01 Core / M01 Core",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Galaxy A01 Core"
-    },
-    {
-     "code": "",
-     "name": "Galaxy M01 Core"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "A01 العادية أكبر — لا تتوافق",
-   "titleEn": "Screen Samsung A01 Core / M01 Core",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Regular A01 is larger — not compatible"
-  },
-  {
    "slug": "scr3-narzo10a-20a",
    "title": "شاشة ريلمي Narzo 10A / Narzo 20A",
    "partType": "screen",
@@ -21594,35 +21315,6 @@
    "notCompatibleEn": "Regular F5 differs in front camera"
   },
   {
-   "slug": "scr3-oppo-a72-a52-a92",
-   "title": "شاشة أوبو A72 / A52 / A92",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Oppo"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Oppo A72"
-    },
-    {
-     "code": "",
-     "name": "Oppo A52"
-    },
-    {
-     "code": "",
-     "name": "Oppo A92"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "نسخ 5G من نفس الأسماء شاشات مختلفة",
-   "titleEn": "Screen Oppo A72 / A52 / A92",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "5G versions with same names have different screens"
-  },
-  {
    "slug": "scr3-oppo-a5s-a7-a12",
    "title": "شاشة أوبو A5s / A7 / A12 / ريلمي 3",
    "partType": "screen",
@@ -21633,15 +21325,15 @@
    ],
    "models": [
     {
-     "code": "",
+     "code": "CPH1909",
      "name": "Oppo A5s"
     },
     {
-     "code": "",
+     "code": "CPH1901",
      "name": "Oppo A7"
     },
     {
-     "code": "",
+     "code": "CPH2083",
      "name": "Oppo A12"
     },
     {
@@ -21654,11 +21346,11 @@
     }
    ],
    "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "قارن قصة النوتش والموصل",
+   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت مثال مذكور بأدلة التوافق كشاشة مشتركة بين أجهزة شقيقة. طابق الشريط المرن قبل التثبيت",
+   "notCompatible": "قارن قصة النوتش والموصل A12 هنا أوبو ليست سامسونج — تنبيه للبراند قبل الطلب",
    "titleEn": "Screen Oppo A5s / A7 / A12 / Realme 3",
    "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Compare notch cutout and connector"
+   "notCompatibleEn": "Compare notch cutout and connector A12 here is Oppo, not Samsung — check the brand before ordering."
   },
   {
    "slug": "scr3-realme8i-9i",
@@ -21768,40 +21460,6 @@
    "titleEn": "Screen Vivo Y35 4G / Y35 Plus",
    "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
    "notCompatibleEn": "Y35 5G size differs — match code"
-  },
-  {
-   "slug": "scr3-vivo-v40e-t3pro",
-   "title": "شاشة فيفو V40e / T3 Pro / iQOO Z9s",
-   "partType": "screen",
-   "partCode": "AMOLED combo",
-   "brands": [
-    "Vivo",
-    "iQOO"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Vivo V40e"
-    },
-    {
-     "code": "",
-     "name": "Vivo T3 Pro"
-    },
-    {
-     "code": "",
-     "name": "iQOO Z9s"
-    },
-    {
-     "code": "",
-     "name": "iQOO Z9s Pro"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "قارن انحناء الحواف والإطار",
-   "titleEn": "Screen Vivo V40e / T3 Pro / iQOO Z9s",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Compare edge curvature and frame"
   },
   {
    "slug": "scr3-vivo-t1x-y33s",
@@ -21943,36 +21601,6 @@
    "notCompatibleEn": "Regular V17 / V19 differ"
   },
   {
-   "slug": "scr3-iqoo12-neo9",
-   "title": "شاشة iQOO 12 / Neo 9 / فيفو X100s",
-   "partType": "screen",
-   "partCode": "AMOLED combo",
-   "brands": [
-    "Vivo",
-    "iQOO"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "iQOO 12"
-    },
-    {
-     "code": "",
-     "name": "iQOO Neo 9"
-    },
-    {
-     "code": "",
-     "name": "Vivo X100s"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "نسخ Pro تختلف بالتحديث — اختبر قبل التثبيت",
-   "titleEn": "Screen iQOO 12 / Neo 9 / Vivo X100s",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Pro versions differ in refresh rate — test before fitting"
-  },
-  {
    "slug": "scr3-vivo-v60",
    "title": "شاشة فيفو V60 / V60e",
    "partType": "screen",
@@ -21996,231 +21624,6 @@
    "titleEn": "Screen Vivo V60 / V60e",
    "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
    "notCompatibleEn": "Compare curvature and frame"
-  },
-  {
-   "slug": "scr3-honor-x9-magic4lite",
-   "title": "شاشة هونر X9 / Magic4 Lite",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Honor X9"
-    },
-    {
-     "code": "",
-     "name": "Honor Magic4 Lite"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "X9a شاشة منحنية مختلفة",
-   "titleEn": "Screen Honor X9 / Magic4 Lite",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "X9a curved screen differs"
-  },
-  {
-   "slug": "scr3-honor-x7-play6t",
-   "title": "شاشة هونر X7 / Play 6T",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Honor X7"
-    },
-    {
-     "code": "",
-     "name": "Honor Play 6T"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "X7a / X7b تختلف",
-   "titleEn": "Screen Honor X7 / Play 6T",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "X7a / X7b differ"
-  },
-  {
-   "slug": "scr3-honor-x5-x6a",
-   "title": "شاشة هونر X5 / X5 Plus / X6a",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Honor X5"
-    },
-    {
-     "code": "",
-     "name": "Honor X5 Plus"
-    },
-    {
-     "code": "",
-     "name": "Honor X6a"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "قارن قصة النوتش",
-   "titleEn": "Screen Honor X5 / X5 Plus / X6a",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Compare notch cutout"
-  },
-  {
-   "slug": "scr3-honor-x8-family",
-   "title": "شاشة هونر X8 / X8a / X8b",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Honor X8"
-    },
-    {
-     "code": "",
-     "name": "Honor X8a"
-    },
-    {
-     "code": "",
-     "name": "Honor X8b"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "X8 5G تختلف عن X8 4G",
-   "titleEn": "Screen Honor X8 / X8a / X8b",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "X8 5G differs from X8 4G"
-  },
-  {
-   "slug": "scr3-honor-x40",
-   "title": "شاشة هونر X40 / X40i / X40 GT",
-   "partType": "screen",
-   "partCode": "AMOLED combo",
-   "brands": [
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Honor X40"
-    },
-    {
-     "code": "",
-     "name": "Honor X40i"
-    },
-    {
-     "code": "",
-     "name": "Honor X40 GT"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "قارن التحديث والإطار",
-   "titleEn": "Screen Honor X40 / X40i / X40 GT",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Compare refresh rate and frame"
-  },
-  {
-   "slug": "scr3-nova5t-honor20",
-   "title": "شاشة هواوي Nova 5T / هونر 20 / 20s / 20 Pro",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Huawei",
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Huawei Nova 5T"
-    },
-    {
-     "code": "",
-     "name": "Honor 20"
-    },
-    {
-     "code": "",
-     "name": "Honor 20s"
-    },
-    {
-     "code": "",
-     "name": "Honor 20 Pro"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "قارن موضع كاميرا الثقب",
-   "titleEn": "Screen Huawei Nova 5T / Honor 20 / 20s / 20 Pro",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Compare punch-hole camera position"
-  },
-  {
-   "slug": "scr3-honor8a",
-   "title": "شاشة هونر 8A / Play 8A / 8A Pro",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Honor 8A"
-    },
-    {
-     "code": "",
-     "name": "Honor Play 8A"
-    },
-    {
-     "code": "",
-     "name": "Honor 8A Pro"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "8X شاشة أكبر",
-   "titleEn": "Screen Honor 8A / Play 8A / 8A Pro",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "8X screen is larger"
-  },
-  {
-   "slug": "scr3-honor-x7c-x7d",
-   "title": "شاشة هونر X7c / X7d",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Honor X7c"
-    },
-    {
-     "code": "",
-     "name": "Honor X7d"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "طابق نسخة 4G و5G",
-   "titleEn": "Screen Honor X7c / X7d",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Match 4G and 5G version"
   },
   {
    "slug": "scr3-moto-e7",
@@ -22654,35 +22057,6 @@
    "notCompatibleEn": "Transfer original home button for fingerprint"
   },
   {
-   "slug": "scr3-camon19pro",
-   "title": "شاشة تكنو Camon 19 / Camon 19 Pro / Camon 19 Pro 5G",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Tecno"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Tecno Camon 19"
-    },
-    {
-     "code": "",
-     "name": "Tecno Camon 19 Pro"
-    },
-    {
-     "code": "",
-     "name": "Tecno Camon 19 Pro 5G"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "طابق رمز CI6 / CI8 / CI7",
-   "titleEn": "Screen Tecno Camon 19 / Camon 19 Pro / Camon 19 Pro 5G",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Match code CI6 / CI8 / CI7"
-  },
-  {
    "slug": "scr3-itel-a37-a26",
    "title": "شاشة آيتل A37 / A26",
    "partType": "screen",
@@ -22706,150 +22080,6 @@
    "titleEn": "Screen itel A37 / A26",
    "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
    "notCompatibleEn": "Compare connector before fitting"
-  },
-  {
-   "slug": "scr3-s23plus-zero30",
-   "title": "شاشة آيتل S23 Plus / إنفينكس Zero 30 4G / Zero 30 5G",
-   "partType": "screen",
-   "partCode": "AMOLED combo",
-   "brands": [
-    "Infinix",
-    "itel"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "itel S23 Plus"
-    },
-    {
-     "code": "",
-     "name": "Infinix Zero 30"
-    },
-    {
-     "code": "",
-     "name": "Infinix Zero 30 5G"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "قارن الانحناء والإطار",
-   "titleEn": "Screen itel S23 Plus / Infinix Zero 30 4G / Zero 30 5G",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Compare curvature and frame"
-  },
-  {
-   "slug": "scr3-spark5air-pouvoir4",
-   "title": "شاشة تكنو Spark 5 Air / Spark 6 Air / Pouvoir 4",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Tecno"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Tecno Spark 5 Air"
-    },
-    {
-     "code": "",
-     "name": "Tecno Spark 6 Air"
-    },
-    {
-     "code": "",
-     "name": "Tecno Pouvoir 4"
-    },
-    {
-     "code": "",
-     "name": "Tecno Pouvoir 4 Pro"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "Spark 5 / 6 العادية أصغر",
-   "titleEn": "Screen Tecno Spark 5 Air / Spark 6 Air / Pouvoir 4",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Regular Spark 5 / 6 are smaller"
-  },
-  {
-   "slug": "scr3-hot9play-smart4plus",
-   "title": "شاشة إنفينكس Hot 9 Play / Smart 4 Plus",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Infinix"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Infinix Hot 9 Play"
-    },
-    {
-     "code": "",
-     "name": "Infinix Smart 4 Plus"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "Hot 9 العادية شاشة مختلفة",
-   "titleEn": "Screen Infinix Hot 9 Play / Smart 4 Plus",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Regular Hot 9 screen differs"
-  },
-  {
-   "slug": "scr3-note10-pova2",
-   "title": "شاشة إنفينكس Note 10 / تكنو Pova 2",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Infinix",
-    "Tecno"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Infinix Note 10"
-    },
-    {
-     "code": "",
-     "name": "Tecno Pova 2"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "Note 10 Pro تحديث أعلى — اختبر قبل التثبيت",
-   "titleEn": "Screen Infinix Note 10 / Tecno Pova 2",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Note 10 Pro has higher refresh rate — test before fitting"
-  },
-  {
-   "slug": "scr3-smart4-spark4lite",
-   "title": "شاشة إنفينكس Smart 4 / تكنو Spark 4 Lite / Pop 3 Plus",
-   "partType": "screen",
-   "partCode": "LCD combo",
-   "brands": [
-    "Infinix",
-    "Tecno"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Infinix Smart 4"
-    },
-    {
-     "code": "",
-     "name": "Tecno Spark 4 Lite"
-    },
-    {
-     "code": "",
-     "name": "Tecno Pop 3 Plus"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز الجهاز والموصل وعدّ الأطراف، واختبر اللمس والإضاءة قبل التثبيت",
-   "notCompatible": "طابق رمز X653 / KC8 / BB4",
-   "titleEn": "Screen Infinix Smart 4 / Tecno Spark 4 Lite / Pop 3 Plus",
-   "noteEn": "Match device code and connector and count pins, and test touch and brightness before fitting",
-   "notCompatibleEn": "Match code X653 / KC8 / BB4"
   },
   {
    "slug": "bat3-eb-ba146aby",
@@ -23011,43 +22241,6 @@
    "titleEn": "Battery EB-BG610ABE Samsung J7 Prime / J4 Plus / J6 Plus",
    "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
    "notCompatibleEn": "Compare connector position"
-  },
-  {
-   "slug": "bat3-eb-bg781aby",
-   "title": "بطارية EB-BG781ABY سامسونج S20 FE / A52 / A52s",
-   "partType": "battery",
-   "partCode": "EB-BG781ABY",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Galaxy S20 FE"
-    },
-    {
-     "code": "",
-     "name": "Galaxy S20 FE 5G"
-    },
-    {
-     "code": "",
-     "name": "Galaxy A52"
-    },
-    {
-     "code": "",
-     "name": "Galaxy A52 5G"
-    },
-    {
-     "code": "",
-     "name": "Galaxy A52s"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "طابق الرمز — نسخ FE تختلف",
-   "titleEn": "Battery EB-BG781ABY Samsung S20 FE / A52 / A52s",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "Match code — FE versions differ"
   },
   {
    "slug": "bat3-eb-bg580abu",
@@ -23216,160 +22409,6 @@
    "notCompatibleEn": "A32 5G battery differs"
   },
   {
-   "slug": "bat3-bl49lx",
-   "title": "بطارية BL-49LX إنفينكس Hot 12 / Hot 20s",
-   "partType": "battery",
-   "partCode": "BL-49LX",
-   "brands": [
-    "Infinix"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Infinix Hot 12"
-    },
-    {
-     "code": "",
-     "name": "Infinix Hot 20s"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "Hot 12i / 12 Play تختلف",
-   "titleEn": "Battery BL-49LX Infinix Hot 12 / Hot 20s",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "Hot 12i / 12 Play differ"
-  },
-  {
-   "slug": "bat3-bl51bx",
-   "title": "بطارية BL-51BX إنفينكس Note 8 / Hot 10 / Note 8i",
-   "partType": "battery",
-   "partCode": "BL-51BX",
-   "brands": [
-    "Infinix"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Infinix Note 8"
-    },
-    {
-     "code": "",
-     "name": "Infinix Hot 10"
-    },
-    {
-     "code": "",
-     "name": "Infinix Note 8i"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "طابق رمز X692 / X682",
-   "titleEn": "Battery BL-51BX Infinix Note 8 / Hot 10 / Note 8i",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "Match code X692 / X682"
-  },
-  {
-   "slug": "bat3-bl49nt",
-   "title": "بطارية BL-49NT إنفينكس Hot 30i / Smart 9 / Smart 10",
-   "partType": "battery",
-   "partCode": "BL-49NT",
-   "brands": [
-    "Infinix",
-    "Tecno"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Infinix Hot 30i"
-    },
-    {
-     "code": "",
-     "name": "Infinix Smart 7 HD"
-    },
-    {
-     "code": "",
-     "name": "Infinix Smart 9"
-    },
-    {
-     "code": "",
-     "name": "Infinix Smart 10"
-    },
-    {
-     "code": "",
-     "name": "Tecno Spark Go 1"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "قارن موضع الموصل — عائلة X6525 قريبة",
-   "titleEn": "Battery BL-49NT Infinix Hot 30i / Smart 9 / Smart 10",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "Compare connector position — X6525 family is close"
-  },
-  {
-   "slug": "bat3-bl5abt",
-   "title": "بطارية BL-5ABT تكنو Pova 6 Neo / Spark 30C / Spark 30",
-   "partType": "battery",
-   "partCode": "BL-5ABT",
-   "brands": [
-    "Tecno"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Tecno Pova 6 Neo 5G"
-    },
-    {
-     "code": "",
-     "name": "Tecno Spark 30C"
-    },
-    {
-     "code": "",
-     "name": "Tecno Spark 30"
-    },
-    {
-     "code": "",
-     "name": "Tecno Spark 30 5G"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "طابق رمز KI5 / KL6",
-   "titleEn": "Battery BL-5ABT Tecno Pova 6 Neo / Spark 30C / Spark 30",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "Match code KI5 / KL6"
-  },
-  {
-   "slug": "bat3-bm4f",
-   "title": "بطارية BM4F شاومي Mi 9 Lite / Mi CC9 / Mi A3",
-   "partType": "battery",
-   "partCode": "BM4F",
-   "brands": [
-    "Xiaomi"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Mi 9 Lite"
-    },
-    {
-     "code": "",
-     "name": "Mi CC9"
-    },
-    {
-     "code": "",
-     "name": "Mi A3"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "قارن طول الشريط المرن",
-   "titleEn": "Battery BM4F Xiaomi Mi 9 Lite / Mi CC9 / Mi A3",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "Compare flex length"
-  },
-  {
    "slug": "bat3-bm46",
    "title": "بطارية BM46 ريدمي Note 3 / Note 3 Pro",
    "partType": "battery",
@@ -23446,32 +22485,6 @@
    "titleEn": "Battery BN47 Redmi 6 Pro / Mi A2 Lite",
    "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
    "notCompatibleEn": "Redmi 6 / 6A battery BN37"
-  },
-  {
-   "slug": "bat3-bn51",
-   "title": "بطارية BN51 ريدمي 8 / 8A",
-   "partType": "battery",
-   "partCode": "BN51",
-   "brands": [
-    "Xiaomi",
-    "Redmi"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Redmi 8"
-    },
-    {
-     "code": "",
-     "name": "Redmi 8A"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "8A Pro نفس العائلة — طابق الرمز",
-   "titleEn": "Battery BN51 Redmi 8 / 8A",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "8A Pro is same family — match code"
   },
   {
    "slug": "bat3-bn41",
@@ -23836,31 +22849,6 @@
    "notCompatibleEn": "X50 Pro battery differs"
   },
   {
-   "slug": "bat3-blp801",
-   "title": "بطارية BLP801 ون بلس 8T / 9R",
-   "partType": "battery",
-   "partCode": "BLP801",
-   "brands": [
-    "OnePlus"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "OnePlus 8T"
-    },
-    {
-     "code": "",
-     "name": "OnePlus 9R"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "بطارية مزدوجة الخلية — طابق الموصلين",
-   "titleEn": "Battery BLP801 OnePlus 8T / 9R",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "Dual-cell battery — match both connectors"
-  },
-  {
    "slug": "bat3-blp879",
    "title": "بطارية BLP879 أوبو A36 / A96",
    "partType": "battery",
@@ -23967,64 +22955,6 @@
    "titleEn": "Battery BA7 Vivo V3 / old Y55",
    "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
    "notCompatibleEn": "Modern Y55 battery differs"
-  },
-  {
-   "slug": "bat3-ba33",
-   "title": "بطارية BA33 فيفو Y18 / Y03 / Y28e 5G",
-   "partType": "battery",
-   "partCode": "BA33",
-   "brands": [
-    "Vivo"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Vivo Y18"
-    },
-    {
-     "code": "",
-     "name": "Vivo Y03"
-    },
-    {
-     "code": "",
-     "name": "Vivo Y28e 5G"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "طابق رمز V2435 / V2332",
-   "titleEn": "Battery BA33 Vivo Y18 / Y03 / Y28e 5G",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "Match code V2435 / V2332"
-  },
-  {
-   "slug": "bat3-hb496590efw",
-   "title": "بطارية HB496590EFW هونر X7 / X6 / X8 5G",
-   "partType": "battery",
-   "partCode": "HB496590EFW",
-   "brands": [
-    "Honor"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Honor X7"
-    },
-    {
-     "code": "",
-     "name": "Honor X6"
-    },
-    {
-     "code": "",
-     "name": "Honor X8 5G"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "طابق رمز البطارية حرفياً وموضع الموصل وطول الشريط المرن، وافحص الشحن بعد التركيب",
-   "notCompatible": "X8 4G بطارية مختلفة",
-   "titleEn": "Battery HB496590EFW Honor X7 / X6 / X8 5G",
-   "noteEn": "Match battery code exactly, connector position and flex length, and check charging after fitting",
-   "notCompatibleEn": "X8 4G battery differs"
   },
   {
    "slug": "bat3-hb366481ecw",
@@ -29722,31 +28652,6 @@
    "notCompatibleEn": "Compare contact points."
   },
   {
-   "slug": "spk3-vivo-y22s-y35",
-   "title": "سماعة فيفو Y22s / Y35",
-   "partType": "speaker",
-   "partCode": "Loudspeaker",
-   "brands": [
-    "Vivo"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Vivo Y22s"
-    },
-    {
-     "code": "",
-     "name": "Vivo Y35"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "قارن نقاط التلامس والحشوة، وافحص الصوت قبل الإغلاق",
-   "notCompatible": "Y22 العادية اختبر قبل الإغلاق",
-   "titleEn": "Speaker Vivo Y22s / Y35",
-   "noteEn": "Compare the contact points and gasket, and test the sound before closing.",
-   "notCompatibleEn": "Standard Y22: test before closing."
-  },
-  {
    "slug": "spk3-transsion-smart7",
    "title": "سماعة Smart 7 / Spark Go 2023 / آيتل A60",
    "partType": "speaker",
@@ -30322,31 +29227,6 @@
    "notCompatibleEn": "Compare size and cutout before pressing. Warning: A3 and 14C sizes differ; match size exactly before fixing."
   },
   {
-   "slug": "oca3-realme-c63-c61",
-   "title": "زجاج OCA ريلمي C63 / C61",
-   "partType": "oca",
-   "partCode": "OCA glass",
-   "brands": [
-    "Realme"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Realme C63"
-    },
-    {
-     "code": "",
-     "name": "Realme C61"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "قارن قصة النوتش والكاميرا على الشاشة قبل الكبس",
-   "notCompatible": "C63 5G اختبر القصة",
-   "titleEn": "OCA glass Realme C63 / C61",
-   "noteEn": "Compare the notch and camera cutout on the screen before pressing.",
-   "notCompatibleEn": "C63 5G: test the cutout."
-  },
-  {
    "slug": "oca3-hot50",
    "title": "زجاج OCA إنفينكس Hot 50 4G / Hot 50i",
    "partType": "oca",
@@ -30422,32 +29302,6 @@
    "titleEn": "OCA glass Redmi 13C 4G / Poco C65",
    "noteEn": "Compare the notch and camera cutout on the screen before pressing.",
    "notCompatibleEn": "13C 5G cutout is different."
-  },
-  {
-   "slug": "oca3-spark20-smart8",
-   "title": "زجاج OCA تكنو Spark 20 / إنفينكس Smart 8",
-   "partType": "oca",
-   "partCode": "OCA glass",
-   "brands": [
-    "Infinix",
-    "Tecno"
-   ],
-   "models": [
-    {
-     "code": "",
-     "name": "Tecno Spark 20"
-    },
-    {
-     "code": "",
-     "name": "Infinix Smart 8"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "قارن قصة النوتش والكاميرا على الشاشة قبل الكبس",
-   "notCompatible": "قارن قصة الثقب",
-   "titleEn": "OCA glass Tecno Spark 20 / Infinix Smart 8",
-   "noteEn": "Compare the notch and camera cutout on the screen before pressing.",
-   "notCompatibleEn": "Compare hole cutout."
   },
   {
    "slug": "oca3-note11-m4pro",
@@ -33977,31 +32831,6 @@
    "titleEn": "Screen Redmi Note 17 Pro 5G / Poco X8 5G",
    "noteEn": "Shared full screen: match the code and test image, touch and fingerprint before fixing, and check whether screen is with frame or without frame.",
    "notCompatibleEn": "Do not fit on standard Note 17 or Note 17 Pro Max."
-  },
-  {
-   "slug": "bat3-galaxy-a36-a37",
-   "title": "بطارية سامسونج A36 5G / A37 5G",
-   "partType": "battery",
-   "partCode": "",
-   "brands": [
-    "Samsung"
-   ],
-   "models": [
-    {
-     "name": "Galaxy A36 5G",
-     "code": "SM-A366"
-    },
-    {
-     "name": "Galaxy A37 5G",
-     "code": "SM-A376"
-    }
-   ],
-   "confidence": "conditional",
-   "note": "قارن حجم البطارية ومكان الموصل وطول الشريط مرن قبل التركيب، واختبر الشحن بعد التثبيت.",
-   "notCompatible": "لا تعمّم التوافق على شريط مرن الأزرار الجانبية، فهي مختلفة بين A36 وA37.",
-   "titleEn": "Battery Samsung A36 5G / A37 5G",
-   "noteEn": "Compare battery size, connector position and flex cable length before fitting, and test charging after fixing.",
-   "notCompatibleEn": "Do not extend compatibility to side-button flex cable, as it differs between A36 and A37."
   },
   {
    "slug": "flex3-galaxy-a36-a37-a56-main",
@@ -49005,7 +47834,7 @@
    "slug": "oca-v27-realme-c61-c53-c63",
    "title": "زجاج أمامي مع لاصق OCA لريلمي C61 وC53 وC63",
    "partType": "oca",
-   "partCode": "",
+   "partCode": "OCA glass",
    "brands": [
     "Realme"
    ],
@@ -49023,12 +47852,12 @@
      "name": "Realme C63"
     }
    ],
-   "confidence": "disputed",
-   "note": "توجد قوائم تجمع الطرازات الثلاثة وأخرى تفصل C53 عن C61 وC63؛ طابق الأبعاد وفتحة الكاميرا على القطعة القديمة قبل الكبس.",
-   "notCompatible": "",
+   "confidence": "conditional",
+   "note": "توجد قوائم تجمع الطرازات الثلاثة وأخرى تفصل C53 عن C61 وC63؛ طابق الأبعاد وفتحة الكاميرا على القطعة القديمة قبل الكبس. قارن قصة النوتش والكاميرا على الشاشة قبل الكبس",
+   "notCompatible": "C63 5G اختبر القصة",
    "titleEn": "Front glass with OCA adhesive for Realme C61, C53 and C63",
-   "noteEn": "Some listings combine all three models and others separate C53 from C61 and C63; match the dimensions and camera opening on the old part before lamination.",
-   "notCompatibleEn": ""
+   "noteEn": "Some listings combine all three models and others separate C53 from C61 and C63; match the dimensions and camera opening on the old part before lamination. Compare the notch and camera cutout on the screen before pressing.",
+   "notCompatibleEn": "C63 5G: test the cutout."
   },
   {
    "slug": "oca-v27-oppo-a60-a3pro-a3x",
