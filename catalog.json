@@ -1,5 +1,5 @@
 {
- "catalogVersion": 20261233,
+ "catalogVersion": 20261234,
  "updatedAt": "2026-12-27T20:13:21.077935+00:00",
  "groups": [
   {
@@ -72453,6 +72453,76 @@
    "titleEn": "Redmi Note 9S battery - BN55 (BN53 fits as substitute)",
    "noteEn": "The original Redmi Note 9S battery is BN55, 5020mAh. Workshop-tested: a BN53 battery fits the Note 9S in place of BN55 and works. Before fixing, compare the flex connector, its length and the battery position in the frame, and test charging and battery percentage after fitting.",
    "notCompatibleEn": "Do not confuse with BN52 for Note 9 Pro or BN54 for Note 9. BN53 fit is workshop-tested on the Note 9S specifically; do not extend it to another model without testing."
+  },
+  {
+   "slug": "camera-note10-5g-m3pro-note11se-48mp",
+   "title": "كاميرا رئيسية 48MP ريدمي Note 10 5G / Note 11 SE الصيني / بوكو M3 Pro 5G",
+   "partType": "camera",
+   "partCode": "48MP",
+   "brands": [
+    "Xiaomi",
+    "Redmi",
+    "Poco"
+   ],
+   "models": [
+    {
+     "code": "M2103K19G",
+     "name": "Redmi Note 10 5G"
+    },
+    {
+     "code": "",
+     "name": "Redmi Note 10T 5G"
+    },
+    {
+     "code": "M2104K10AC",
+     "name": "Poco M3 Pro 5G"
+    },
+    {
+     "code": "",
+     "name": "Redmi Note 11 SE"
+    }
+   ],
+   "confidence": "confirmed",
+   "note": "الكاميرا الرئيسية 48MP مشتركة بين Note 10 5G وNote 10T 5G وبوكو M3 Pro 5G وNote 11 SE الصيني 5G. انتبه: هذا للنسخة الصينية 5G ذات الكاميرتين الخلفيتين فقط. النسخة الهندية 4G من Note 11 SE فيها أربع كاميرات وكاميراتها من عائلة Note 10S، وكاميرا Note 11S الرئيسية 108MP لا تركب.",
+   "notCompatible": "كاميرا Note 11S الرئيسية 108MP وكاميرات Note 11 SE الهندي 4G لا تركب.",
+   "titleEn": "Redmi Note 10 5G / Note 11 SE (China) / Poco M3 Pro 5G 48MP main camera",
+   "noteEn": "The 48MP main camera is shared by Note 10 5G, Note 10T 5G, Poco M3 Pro 5G and the Chinese 5G Note 11 SE. Warning: this is for the Chinese 5G version with two rear cameras only. The Indian 4G Note 11 SE has four rear cameras from the Note 10S family, and the Note 11S 108MP main camera does not fit.",
+   "notCompatibleEn": "The Note 11S 108MP main camera and Indian 4G Note 11 SE cameras do not fit."
+  },
+  {
+   "slug": "camera-note10-5g-m3pro-note11se-depth2mp",
+   "title": "كاميرا عمق 2MP ريدمي Note 10 5G / Note 11 SE الصيني / بوكو M3 Pro 5G",
+   "partType": "camera",
+   "partCode": "2MP Depth",
+   "brands": [
+    "Xiaomi",
+    "Redmi",
+    "Poco"
+   ],
+   "models": [
+    {
+     "code": "M2103K19G",
+     "name": "Redmi Note 10 5G"
+    },
+    {
+     "code": "",
+     "name": "Redmi Note 10T 5G"
+    },
+    {
+     "code": "M2104K10AC",
+     "name": "Poco M3 Pro 5G"
+    },
+    {
+     "code": "",
+     "name": "Redmi Note 11 SE"
+    }
+   ],
+   "confidence": "conditional",
+   "note": "الكاميرا الخلفية الثانية 2MP في Note 11 SE الصيني هي كاميرا عمق من عائلة Note 10 5G وبوكو M3 Pro 5G. لا تأخذ كاميرا الماكرو 2MP من هذه الأجهزة، فهي قطعة مختلفة. قارن الموصل وطول الشريط وجرّب وضع البورتريه قبل التثبيت. انتبه: هذا للنسخة الصينية 5G ذات الكاميرتين الخلفيتين فقط. النسخة الهندية 4G من Note 11 SE فيها أربع كاميرات وكاميراتها من عائلة Note 10S، وكاميرا Note 11S الرئيسية 108MP لا تركب.",
+   "notCompatible": "كاميرا الماكرو 2MP لا تركب مكان كاميرا العمق رغم نفس الدقة.",
+   "titleEn": "Redmi Note 10 5G / Note 11 SE (China) / Poco M3 Pro 5G 2MP depth camera",
+   "noteEn": "The second 2MP rear camera on the Chinese Note 11 SE is a depth camera from the Note 10 5G / Poco M3 Pro 5G family. Do not use their 2MP macro camera, it is a different part. Compare connector and flex length and test portrait mode before fitting. Warning: this is for the Chinese 5G version with two rear cameras only. The Indian 4G Note 11 SE has four rear cameras from the Note 10S family, and the Note 11S 108MP main camera does not fit.",
+   "notCompatibleEn": "The 2MP macro camera does not fit in place of the depth camera despite the same resolution."
   }
  ]
 }
