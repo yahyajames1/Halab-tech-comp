@@ -1,6 +1,6 @@
 {
- "catalogVersion": 20261234,
- "updatedAt": "2026-12-27T20:13:21.077935+00:00",
+ "catalogVersion": 20261235,
+ "updatedAt": "2027-01-02T09:36:23Z",
  "groups": [
   {
    "slug": "samsung-a12-screen",
@@ -9202,19 +9202,15 @@
   },
   {
    "slug": "charging-transsion-x669",
-   "title": "لوحة شحن ترانشن (Hot 30i / Smart 8 / Spark 20)",
+   "title": "لوحة شحن ترانشن (Smart 8 / Hot 40i / Spark 20)",
    "partType": "charging",
-   "partCode": "CC-TRANS-X669",
+   "partCode": "X6525 / KJ5",
    "brands": [
     "Infinix",
     "Tecno",
     "itel"
    ],
    "models": [
-    {
-     "code": "X669",
-     "name": "Infinix Hot 30i"
-    },
     {
      "code": "X6525",
      "name": "Infinix Smart 8"
@@ -9241,11 +9237,11 @@
     }
    ],
    "confidence": "conditional",
-   "note": "",
-   "notCompatible": "اختبر الشحن والميكروفون والشبكة قبل الإغلاق",
-   "titleEn": "Transsion Charging Board (Hot 30i / Smart 8 / Spark 20)",
-   "noteEn": "",
-   "notCompatibleEn": "Test charging, microphone and network before closing"
+   "note": "طابق شكل اللوحة والميكروفون، واختبر الشحن والبيانات والشبكة قبل الإغلاق.",
+   "notCompatible": "فخ: Hot 30i لا يتوافق مع لوحة Smart 8؛ لوحة Hot 30i تركب مع Spark Go 2023، وهي مجرّبة في الورشة. اختبر الشحن والميكروفون والشبكة قبل الإغلاق.",
+   "titleEn": "Transsion Charging Board (Smart 8 / Hot 40i / Spark 20)",
+   "noteEn": "Match the board shape and microphone, and test charging, data and network before closing.",
+   "notCompatibleEn": "Trap: Hot 30i is not compatible with the Smart 8 board; the Hot 30i board fits with Spark Go 2023, workshop-tested. Test charging, microphone and network before closing."
   },
   {
    "slug": "charging-transsion-45w",
@@ -39359,13 +39355,18 @@
   },
   {
    "slug": "chg4-spark30-pova6neo",
-   "title": "لوحة شحن تكنو Spark 30 / Pova 6 Neo",
+   "title": "لوحة شحن ترانشن (Hot 30i / Spark Go 2023 / Spark 30)",
    "partType": "charging",
    "partCode": "Charging board KL6 family",
    "brands": [
+    "Infinix",
     "Tecno"
    ],
    "models": [
+    {
+     "code": "X669",
+     "name": "Infinix Hot 30i"
+    },
     {
      "name": "Tecno Spark 30 4G",
      "code": "KL6"
@@ -39388,11 +39389,11 @@
     }
    ],
    "confidence": "conditional",
-   "note": "طابق رمز الجهاز وشكل اللوحة والميكروفون، واختبر الشحن والبيانات قبل الإغلاق بسبب اختلاف النسخ وسرعات الشحن.",
-   "notCompatible": "لا تخلط مع لوحة Spark 30 Pro أو Pova 6 Pro؛ اختلاف سرعة الشحن والرمز قد يمنع التوافق الكامل.",
-   "titleEn": "Charging board Tecno Spark 30 / Pova 6 Neo",
-   "noteEn": "Match the device code, board shape and microphone, and test charging and data before closing due to differing versions and charging speeds.",
-   "notCompatibleEn": "Do not confuse with the Spark 30 Pro or Pova 6 Pro board; differing charging speed and code may prevent full compatibility."
+   "note": "مجرّبة في الورشة: لوحة Hot 30i تركب مع Spark Go 2023. طابق رمز الجهاز وشكل اللوحة والميكروفون، واختبر الشحن والبيانات والشبكة قبل الإغلاق بسبب اختلاف النسخ وسرعات الشحن.",
+   "notCompatible": "فخ: لوحة Smart 8 لا تتوافق مع Hot 30i رغم تشابه الشكل. لا تخلط مع لوحة Spark 30 Pro أو Pova 6 Pro؛ اختلاف سرعة الشحن والرمز قد يمنع التوافق الكامل.",
+   "titleEn": "Transsion Charging Board (Hot 30i / Spark Go 2023 / Spark 30)",
+   "noteEn": "Workshop-tested: the Hot 30i board fits with Spark Go 2023. Match the device code, board shape and microphone, and test charging, data and network before closing due to differing versions and charging speeds.",
+   "notCompatibleEn": "Trap: the Smart 8 board is not compatible with Hot 30i despite the similar shape. Do not confuse with the Spark 30 Pro or Pova 6 Pro board; differing charging speed and code may prevent full compatibility."
   },
   {
    "slug": "ic4-mt6375p",
